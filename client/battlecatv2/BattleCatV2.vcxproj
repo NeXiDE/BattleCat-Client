@@ -61,6 +61,7 @@
     <ClCompile Include="src\game\sites.cpp" />
     <ClCompile Include="src\game\cert_bypass.cpp" />
     <ClCompile Include="src\game\collision_patch.cpp" />
+    <ClCompile Include="src\game\hit_sound_patch.cpp" />
     <ClCompile Include="src\game\netcode_patch.cpp" />
     <ClCompile Include="src\game\frame_done.cpp" />
     <ClCompile Include="src\game\input_patch.cpp" />
@@ -97,6 +98,7 @@
     <ClInclude Include="src\game\sites.h" />
     <ClInclude Include="src\game\cert_bypass.h" />
     <ClInclude Include="src\game\collision_patch.h" />
+    <ClInclude Include="src\game\hit_sound_patch.h" />
     <ClInclude Include="src\game\netcode_patch.h" />
     <ClInclude Include="src\game\input_patch.h" />
     <ClInclude Include="src\game\dx12_patch.h" />

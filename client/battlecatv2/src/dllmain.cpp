@@ -10,6 +10,7 @@
 #include "game/dx12_patch.h"
 #include "game/world_load_patch.h"
 #include "game/global_chat_patch.h"
+#include "game/hit_sound_patch.h"
 #include "game/input_patch.h"
 #include "game/netcode_patch.h"
 #include "game/server_env.h"
@@ -74,6 +75,7 @@ DWORD WINAPI Worker(LPVOID) {
             bc::Game::InstallDx12Patch();
             bc::Game::InstallWorldLoadPatch();
             bc::Game::InstallGlobalChatPatch();
+            bc::Game::InstallHitSoundPatch();
             if (config.collisionImprovements) {
                 bc::Game::InstallCollisionPatch();
             }
